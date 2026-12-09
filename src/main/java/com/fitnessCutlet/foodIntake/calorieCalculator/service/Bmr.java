@@ -1,7 +1,7 @@
 
-package com.fitnessCutlet.FoodIntake.CalorieCalculator.service;
+package com.fitnessCutlet.foodIntake.calorieCalculator.service;
 
-import com.fitnessCutlet.FoodIntake.CalorieCalculator.model.UserData;
+import com.fitnessCutlet.foodIntake.calorieCalculator.model.UserData;
 import org.springframework.stereotype.Component;
 
 @Component

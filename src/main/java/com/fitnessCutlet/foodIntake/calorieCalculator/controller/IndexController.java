@@ -1,4 +1,4 @@
-package com.fitnessCutlet.FoodIntake.CalorieCalculator.controller;
+package com.fitnessCutlet.foodIntake.calorieCalculator.controller;
 
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.GetMapping;

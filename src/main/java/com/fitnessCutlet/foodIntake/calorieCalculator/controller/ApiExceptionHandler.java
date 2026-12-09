@@ -1,5 +1,5 @@
 
-package com.fitnessCutlet.FoodIntake.CalorieCalculator.controller;
+package com.fitnessCutlet.foodIntake.calorieCalculator.controller;
 
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

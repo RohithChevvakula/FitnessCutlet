@@ -1,5 +1,6 @@
-package com.fitnessCutlet.FoodIntake.CalorieCalculator.model;
+package com.fitnessCutlet.foodIntakes.calorieCalculator.model;
 
+import com.fitnessCutlet.foodIntake.calorieCalculator.model.UserData;
 import org.junit.jupiter.api.Test;
 
 import java.util.Map;

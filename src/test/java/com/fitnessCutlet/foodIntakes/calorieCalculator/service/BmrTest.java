@@ -1,6 +1,7 @@
-package com.fitnessCutlet.FoodIntake.CalorieCalculator.service;
+package com.fitnessCutlet.foodIntakes.calorieCalculator.service;
 
-import com.fitnessCutlet.FoodIntake.CalorieCalculator.model.UserData;
+import com.fitnessCutlet.foodIntake.calorieCalculator.model.UserData;
+import com.fitnessCutlet.foodIntake.calorieCalculator.service.Bmr;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
