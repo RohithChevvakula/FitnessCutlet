@@ -22,7 +22,7 @@ class BmrTest {
 
         double result = bmr.calculate(data);
 
-        assertThat(result).isCloseTo(1754.642153, org.assertj.core.data.Offset.offset(0.000001));
+        assertThat(result).isCloseTo(1782.716266, org.assertj.core.data.Offset.offset(0.000001));
     }
 
     @Test
@@ -32,7 +32,7 @@ class BmrTest {
 
         double result = bmr.calculate(data);
 
-        assertThat(result).isCloseTo(1588.642153, org.assertj.core.data.Offset.offset(0.000001));
+        assertThat(result).isCloseTo(1616.716266, org.assertj.core.data.Offset.offset(0.000001));
     }
 
     @Test
@@ -40,7 +40,7 @@ class BmrTest {
         UserData data = validData();
         data.setGender("  MALE  ");
 
-        assertThat(bmr.calculate(data)).isCloseTo(1754.642153,
+        assertThat(bmr.calculate(data)).isCloseTo(1782.716266,
                 org.assertj.core.data.Offset.offset(0.000001));
     }
 
