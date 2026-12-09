@@ -44,6 +44,27 @@ class BmrTest {
                 org.assertj.core.data.Offset.offset(0.000001));
     }
 
+    @Test
+    void maleBmrIs166CaloriesHigherThanFemaleBmr() {
+        UserData maleData = validData();
+        maleData.setGender("male");
+        UserData femaleData = validData();
+        femaleData.setGender("female");
+
+        assertThat(bmr.calculate(maleData) - bmr.calculate(femaleData)).isEqualTo(166.0);
+    }
+
+    @Test
+    void eachAdditionalYearReducesBmrByFiveCalories() {
+        UserData youngerData = validData();
+        youngerData.setGender("female");
+        UserData olderData = validData();
+        olderData.setGender("female");
+        olderData.setAge(youngerData.getAge() + 1);
+
+        assertThat(bmr.calculate(olderData)).isEqualTo(bmr.calculate(youngerData) - 5.0);
+    }
+
     private UserData validData() {
         UserData data = new UserData();
         data.setAge(30);
