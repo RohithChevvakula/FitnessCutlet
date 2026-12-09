@@ -5,6 +5,7 @@ import com.fitnessCutlet.foodIntake.calorieCalculator.model.UserData;
 import com.fitnessCutlet.foodIntake.calorieCalculator.service.Bmr;
 import org.springframework.stereotype.Component;
 
+// Estimates resting calorie expenditure
 @Component
 public class CalculateBmrTool {
 

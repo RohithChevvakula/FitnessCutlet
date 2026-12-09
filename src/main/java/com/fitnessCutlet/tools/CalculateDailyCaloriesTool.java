@@ -5,6 +5,7 @@ import com.fitnessCutlet.foodIntake.calorieCalculator.model.UserData;
 import com.fitnessCutlet.foodIntake.calorieCalculator.service.CalorieCalculatorService;
 import org.springframework.stereotype.Component;
 
+// Estimates daily calorie needs
 @Component
 public class CalculateDailyCaloriesTool {
 
