@@ -65,6 +65,19 @@ class BmrTest {
         assertThat(bmr.calculate(olderData)).isEqualTo(bmr.calculate(youngerData) - 5.0);
     }
 
+    @Test
+    void calculateConvertsPoundsAndInchesBeforeApplyingFormula() {
+        UserData data = new UserData();
+        data.setAge(25);
+        data.setHeight(72);
+        data.setWeight(200);
+        data.setGender("male");
+
+        // Mifflin-St Jeor: 10*(200 lb in kg) + 6.25*(72 in in cm) - 5*25 + 5.
+        assertThat(bmr.calculate(data)).isCloseTo(1930.18474,
+                org.assertj.core.data.Offset.offset(0.0001));
+    }
+
     private UserData validData() {
         UserData data = new UserData();
         data.setAge(30);
