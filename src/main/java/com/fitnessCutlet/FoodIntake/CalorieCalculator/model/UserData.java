@@ -1,5 +1,5 @@
 
-package com.FitnessCutlet.FoodIntake.CalorieCalculator.model;
+package com.fitnessCutlet.FoodIntake.CalorieCalculator.model;
 
 import lombok.Data;
 

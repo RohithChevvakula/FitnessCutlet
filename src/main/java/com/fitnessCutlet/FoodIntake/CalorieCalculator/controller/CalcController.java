@@ -1,9 +1,9 @@
 
-package com.FitnessCutlet.FoodIntake.CalorieCalculator.controller;
+package com.fitnessCutlet.FoodIntake.CalorieCalculator.controller;
 
-import com.FitnessCutlet.FoodIntake.CalorieCalculator.model.CalcResponse;
-import com.FitnessCutlet.FoodIntake.CalorieCalculator.model.UserData;
-import com.FitnessCutlet.FoodIntake.CalorieCalculator.service.CalorieCalculatorService;
+import com.fitnessCutlet.FoodIntake.CalorieCalculator.model.CalcResponse;
+import com.fitnessCutlet.FoodIntake.CalorieCalculator.model.UserData;
+import com.fitnessCutlet.FoodIntake.CalorieCalculator.service.CalorieCalculatorService;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;

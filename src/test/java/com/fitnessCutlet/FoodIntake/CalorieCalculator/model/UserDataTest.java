@@ -1,4 +1,4 @@
-package com.FitnessCutlet.FoodIntake.CalorieCalculator.model;
+package com.fitnessCutlet.FoodIntake.CalorieCalculator.model;
 
 import org.junit.jupiter.api.Test;
 
